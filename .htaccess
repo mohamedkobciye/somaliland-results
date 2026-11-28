@@ -1,0 +1,17 @@
+# Shared-hosting safe version (no Options / php_flag lines, which cause HTTP 500 on many hosts)
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+</IfModule>
+
+# Block direct web access to internals
+RedirectMatch 403 ^/?(.*/)?(includes|config|database|storage|cron|tests)/
+
+<FilesMatch "\.(sql|lock|log|gz|md|json)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Ministry of Education emblem">
+  <circle cx="60" cy="60" r="56" fill="#0a2a5e" stroke="#2e8b57" stroke-width="5"/>
+  <path d="M60 36 L63.5 46.5 L74.5 46.5 L65.6 53 L69 63.5 L60 57 L51 63.5 L54.4 53 L45.500 46.5 L56.5 46.5 Z" fill="#ffffff"/>
+  <path d="M22 70 Q40 62 60 72 Q80 62 98 70 L98 90 Q80 82 60 92 Q40 82 22 90 Z" fill="#ffffff"/>
+  <path d="M60 72 L60 92" stroke="#0a2a5e" stroke-width="2.500"/>
+  <path d="M20 58 Q18 80 40 100" fill="none" stroke="#2e8b57" stroke-width="4" stroke-linecap="round"/>
+  <path d="M100 58 Q102 80 80 100" fill="none" stroke="#2e8b57" stroke-width="4" stroke-linecap="round"/>
+</svg>
